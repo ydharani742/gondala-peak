@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#d9eff2">
+  <title>Gondola Peaks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Gondola Peaks home"><span class="brand-mark">▲</span><span>GONDOLA<span class="brand-light"> PEAKS</span></span></a>
+      <div class="top-actions"><span class="level-pill" id="levelLabel">LEVEL 01 / 10</span><button class="icon-button" id="soundButton" aria-label="Toggle sound">♪</button><button class="icon-button" id="helpButton" aria-label="How to play">?</button></div>
+    </header>
+    <section class="game-area" aria-label="Gondola Peaks game">
+      <div class="scene-wrap"><canvas id="gameCanvas" aria-label="Alpine mountain construction scene"></canvas>
+        <div class="scene-hud"><div class="hud-card"><span class="hud-label">BUILD BUDGET</span><strong id="budget">$0</strong></div><div class="weather-chip"><span class="wind-icon">〰</span><span id="weatherLabel">CALM BREEZE</span></div></div>
+        <div class="toast" id="toast" role="status"></div>
+        <div class="result-card" id="resultCard"><span class="result-emoji" id="resultEmoji">🎉</span><h2 id="resultTitle">Beautiful ride!</h2><p id="resultText">Your passengers made it safely.</p><div class="stars" id="resultStars">★★★</div><button class="primary-button" id="nextButton">NEXT LEVEL <span>→</span></button></div>
+      </div>
+      <aside class="side-panel">
+        <div class="panel-heading"><span class="eyebrow">THE ALPINE ROUTE</span><h1>Build a way<br>to the summit.</h1><p>Place pylons, shape the cable, and get every passenger across safely.</p></div>
+        <div class="level-progress"><div class="progress-copy"><span>YOUR JOURNEY</span><b id="progressText">1 of 10</b></div><div class="progress-track"><span id="progressBar"></span></div></div>
+        <div class="mission"><div class="mission-icon">🚡</div><div><b id="missionTitle">Cross the valley</b><span id="missionHint">Tap a spot on the ground to add a pylon.</span></div></div>
+        <div class="tools"><button class="tool-button selected" id="buildTool"><span class="tool-icon">＋</span><span><b>Build pylon</b><small>Tap ground to place</small></span><kbd>CLICK</kbd></button><button class="tool-button" id="removeTool"><span class="tool-icon remove-icon">−</span><span><b>Remove pylon</b><small>Then tap a pylon</small></span><kbd>R</kbd></button></div>
+        <div class="cost-row"><span>Construction cost</span><strong id="costLabel">$0</strong></div>
+        <button class="primary-button go-button" id="goButton"><span class="play-icon">▶</span> SEND THE GONDOLA</button>
+        <div class="panel-foot"><span class="status-dot"></span><span id="statusText">Ready to build</span><button id="resetButton">RESET</button></div>
+      </aside>
+    </section>
+    <footer class="footer"><span>✦ 10 alpine challenges</span><span>Keep the cable high. Watch the wind.</span><span>GONDOLA PEAKS <i>·</i> 2025</span></footer>
+  </main>
+  <div class="modal-backdrop" id="helpModal"><div class="help-modal"><button class="close-button" id="closeHelp" aria-label="Close">×</button><span class="eyebrow">A LITTLE MOUNTAIN KNOW-HOW</span><h2>How to ride it out</h2><ul><li><b>Tap the valley floor</b> to place a pylon. Each one adds to your construction cost.</li><li><b>Drag a pylon up or down</b> to change its height. Shorter cable spans are stronger.</li><li><b>Press “Send the gondola”</b> to test your route. Clear the ground and reach the far station.</li><li><b>Spend less for more stars.</b> Wind and heavier cabins make later levels trickier.</li></ul><button class="primary-button" id="gotIt">GOT IT</button></div></div>
+  <div class="modal-backdrop" id="completionModal"><div class="help-modal completion-modal"><button class="close-button" id="closeCompletion" aria-label="Close">×</button><div class="completion-icon">🏔️</div><span class="eyebrow">JOURNEY COMPLETE</span><h2>Congratulations!</h2><p>You completed all 10 journeys!</p><div class="completion-stars">★★★★★</div><button class="primary-button" id="completionDone">PLAY AGAIN</button></div></div>
+  <script src="game.js"></script>
+</body>
+</html>
