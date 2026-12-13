@@ -1,1 +1,50 @@
-# steve
+# Gondola Peaks
+
+An interactive alpine cable-car construction puzzle game built with HTML5 Canvas, CSS, and vanilla JavaScript. Place and adjust pylons across mountain valleys, manage cable sag and span limits, and guide passengers safely to the summit station.
+
+## Features
+
+- **10 Alpine Levels**: Progress through 10 handcrafted challenges featuring daytime peaks (Levels 1–5) and starlit night valleys (Levels 6–10).
+- **Varied Terrain & Obstacles**: Build over changing valley contours with rivers, pine trees, alpine houses, and rocky outcrops.
+- **Dynamic Wind Effects**: Encounter `CALM BREEZE`, `LIGHT WIND`, and `GUSTY WIND` conditions with animated wind streams and cabin sway.
+- **Span & Clearance Mechanics**: Keep the cable high enough to clear the valley floor while keeping distances between pylons within each level's span limit so the cable doesn't snap.
+- **Cost & Star Rating**: Each pylon costs `$80`. Complete routes efficiently within the level budget to earn up to 3 stars (`★★★`).
+- **Responsive Design**: Adapts cleanly to desktop and mobile screens with touch/pointer support.
+
+## How to Play
+
+1. **Build Pylons**: With **Build pylon** selected, click or tap on the valley floor to place a pylon.
+2. **Adjust Height**: Drag any pylon up or down to raise or lower the cable.
+3. **Remove Pylons**: Select **Remove pylon** (or press `R`) and click/tap a pylon to remove it.
+4. **Launch the Gondola**: Press **SEND THE GONDOLA** to test your route. If the cabin clears the ground and all cable spans hold, your passengers reach the summit!
+
+### Controls
+
+| Action | Control |
+| --- | --- |
+| Place pylon | Click / tap the valley floor |
+| Adjust pylon height | Drag a pylon up or down |
+| Remove pylon tool | Click **Remove pylon** or press `R` |
+| Close help modal | Click `×` / **GOT IT** or press `Esc` |
+
+## Project Structure
+
+```text
+.
+├── index.html          # Game layout, HUD, side panel, and modals
+├── style.css           # Responsive styling and alpine UI theme
+├── game.js             # Canvas rendering, cable physics, levels, and controls
+├── mobile-preview.png  # Mobile layout preview
+└── wind-preview.png    # Wind effects preview
+```
+
+## Running Locally
+
+No build tools or dependencies are required:
+
+1. Open `index.html` directly in any modern web browser, **or**
+2. Serve the directory with a local static server, for example:
+   ```bash
+   python -m http.server 8000
+   ```
+   Then visit `http://localhost:8000`.
