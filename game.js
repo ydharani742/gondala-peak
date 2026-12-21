@@ -1,6 +1,7 @@
 (() => {
   'use strict';
   // Cable geometry is calculated from the stations and placed pylon supports.
+  // Canvas backing dimensions are scaled for high-density displays.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
