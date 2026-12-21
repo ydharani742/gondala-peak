@@ -12,6 +12,7 @@
   // Placement keeps neighboring pylons from being stacked too close together.
   // Pointer capture lets a pylon drag continue beyond the initial pointer press.
   // The active tool determines whether a support is dragged or removed.
+  // Reset clears the current route and simulation state without changing levels.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
