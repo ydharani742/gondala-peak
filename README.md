@@ -74,3 +74,4 @@ No build tools or dependencies are required:
    - **Keyboard shortcuts**: Press `R` to choose the remove tool or `Esc` to close the help dialog.
    - **Journey completion**: Completing the final level opens a dialog with a play-again option.
    - **Session state**: Level progress and pylon placement are kept in memory and restart when the page reloads.
+   - **Runtime dependencies**: The game uses browser APIs and vanilla JavaScript; no package installation is needed.
