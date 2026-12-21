@@ -9,6 +9,7 @@
   // The selected obstacle is drawn as a centerpiece in the valley scene.
   // The final five levels switch the sky and lighting to a night palette.
   // Wind strength drives both the drifting particles and cabin sway.
+  // Placement keeps neighboring pylons from being stacked too close together.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
