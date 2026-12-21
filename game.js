@@ -16,6 +16,7 @@
   // Ride progress is updated frame by frame with the browser animation loop.
   // Terrain height combines several smooth waves with a central valley.
   // World positions are mapped into the visible span between the scene margins.
+  // Wind particles are reset when the canvas size changes.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);

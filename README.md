@@ -69,3 +69,4 @@ No build tools or dependencies are required:
    - **Ride timing**: The gondola ride lasts a little longer on each successive level.
    - **Terrain profile**: Each scene uses layered mountain silhouettes and a gently varied valley floor.
    - **Canvas scaling**: Scene geometry adapts to the canvas size and device-pixel ratio.
+   - **Wind visuals**: Small animated streaks reflect the current weather condition.
