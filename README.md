@@ -48,3 +48,7 @@ No build tools or dependencies are required:
    python -m http.server 8000
    ```
    Then visit `http://localhost:8000`.
+
+   ## Implementation Notes
+
+   - **Route endpoints**: The route begins and ends at fixed stations on opposite sides of the valley.
