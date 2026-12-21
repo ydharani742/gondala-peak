@@ -67,3 +67,4 @@ No build tools or dependencies are required:
    - **Pylon removal**: Select the remove tool, then choose a support to delete it from the route.
    - **Reset**: Reset clears the current route and lets you retry the same level.
    - **Ride timing**: The gondola ride lasts a little longer on each successive level.
+   - **Terrain profile**: Each scene uses layered mountain silhouettes and a gently varied valley floor.
