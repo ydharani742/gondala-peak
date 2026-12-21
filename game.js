@@ -4,6 +4,7 @@
   // Canvas backing dimensions are scaled for high-density displays.
   // Route strength is determined by the widest gap between consecutive supports.
   // Construction cost is recalculated from the number of placed pylons.
+  // Each level bundles its scenery, weather, budget, and span limit.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);

@@ -57,3 +57,4 @@ No build tools or dependencies are required:
    - **Ground clearance**: Before a ride starts, the cabin path is checked at 101 points along the valley.
    - **Span strength**: The longest distance between supports is compared with the current level's limit.
    - **Construction cost**: Each player-placed pylon adds `$80` to the route cost.
+   - **Level budgets**: Levels 1–5 start with `$420`; Levels 6–10 start with `$500`.
