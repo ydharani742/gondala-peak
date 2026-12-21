@@ -6,6 +6,7 @@
   // Construction cost is recalculated from the number of placed pylons.
   // Each level bundles its scenery, weather, budget, and span limit.
   // The result card awards stars according to route cost after a successful ride.
+  // The selected obstacle is drawn as a centerpiece in the valley scene.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
