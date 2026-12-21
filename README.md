@@ -70,3 +70,4 @@ No build tools or dependencies are required:
    - **Terrain profile**: Each scene uses layered mountain silhouettes and a gently varied valley floor.
    - **Canvas scaling**: Scene geometry adapts to the canvas size and device-pixel ratio.
    - **Wind visuals**: Small animated streaks reflect the current weather condition.
+   - **Cabin motion**: Wind conditions also influence the gondola's gentle sway.
