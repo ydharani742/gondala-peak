@@ -53,3 +53,4 @@ No build tools or dependencies are required:
 
    - **Route endpoints**: The route begins and ends at fixed stations on opposite sides of the valley.
    - **Pylon supports**: Player-placed pylons become cable supports between the two stations.
+   - **Cable shape**: The cable is interpolated between supports with a sag curve for each span.
