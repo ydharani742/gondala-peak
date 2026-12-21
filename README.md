@@ -72,3 +72,4 @@ No build tools or dependencies are required:
    - **Wind visuals**: Small animated streaks reflect the current weather condition.
    - **Cabin motion**: Wind conditions also influence the gondola's gentle sway.
    - **Keyboard shortcuts**: Press `R` to choose the remove tool or `Esc` to close the help dialog.
+   - **Journey completion**: Completing the final level opens a dialog with a play-again option.

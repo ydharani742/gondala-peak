@@ -19,6 +19,7 @@
   // Wind particles are reset when the canvas size changes.
   // Cabin sway is driven by the active level's wind strength.
   // Keyboard shortcuts share the same tool and dialog controls as the buttons.
+  // Finishing the last level opens the campaign completion dialog.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
