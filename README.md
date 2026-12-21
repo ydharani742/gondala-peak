@@ -49,29 +49,30 @@ No build tools or dependencies are required:
    ```
    Then visit `http://localhost:8000`.
 
-   ## Implementation Notes
+## Implementation Notes
 
-   - **Route endpoints**: The route begins and ends at fixed stations on opposite sides of the valley.
-   - **Pylon supports**: Player-placed pylons become cable supports between the two stations.
-   - **Cable shape**: The cable is interpolated between supports with a sag curve for each span.
-   - **Ground clearance**: Before a ride starts, the cabin path is checked at 101 points along the valley.
-   - **Span strength**: The longest distance between supports is compared with the current level's limit.
-   - **Construction cost**: Each player-placed pylon adds `$80` to the route cost.
-   - **Level budgets**: Levels 1–5 start with `$420`; Levels 6–10 start with `$500`.
-   - **Star thresholds**: Successful routes earn three stars below 40% of budget, two below 75%, or one otherwise.
-   - **Obstacle rotation**: The scenery changes in two-level pairs: river, trees, houses, rocks, then river again.
-   - **Day and night**: Levels 1–5 use daytime scenery; Levels 6–10 switch to a starlit palette.
-   - **Wind schedule**: The first four levels are calm; later levels vary between light and gusty wind.
-   - **Pylon spacing**: New pylons need a small minimum distance from existing supports.
-   - **Pylon dragging**: Pointer capture keeps a height adjustment active while the pointer moves.
-   - **Pylon removal**: Select the remove tool, then choose a support to delete it from the route.
-   - **Reset**: Reset clears the current route and lets you retry the same level.
-   - **Ride timing**: The gondola ride lasts a little longer on each successive level.
-   - **Terrain profile**: Each scene uses layered mountain silhouettes and a gently varied valley floor.
-   - **Canvas scaling**: Scene geometry adapts to the canvas size and device-pixel ratio.
-   - **Wind visuals**: Small animated streaks reflect the current weather condition.
-   - **Cabin motion**: Wind conditions also influence the gondola's gentle sway.
-   - **Keyboard shortcuts**: Press `R` to choose the remove tool or `Esc` to close the help dialog.
-   - **Journey completion**: Completing the final level opens a dialog with a play-again option.
-   - **Session state**: Level progress and pylon placement are kept in memory and restart when the page reloads.
-   - **Runtime dependencies**: The game uses browser APIs and vanilla JavaScript; no package installation is needed.
+- **Route endpoints**: The route begins and ends at fixed stations on opposite sides of the valley.
+- **Pylon supports**: Player-placed pylons become cable supports between the two stations.
+- **Cable shape**: The cable is interpolated between supports with a sag curve for each span.
+- **Ground clearance**: Before a ride starts, the cabin path is checked at 101 points along the valley.
+- **Span strength**: The longest distance between supports is compared with the current level's limit.
+- **Construction cost**: Each player-placed pylon adds `$80` to the route cost.
+- **Level budgets**: Levels 1–5 start with `$420`; Levels 6–10 start with `$500`.
+- **Star thresholds**: Successful routes earn three stars below 40% of budget, two below 75%, or one otherwise.
+- **Obstacle rotation**: The scenery changes in two-level pairs: river, trees, houses, rocks, then river again.
+- **Day and night**: Levels 1–5 use daytime scenery; Levels 6–10 switch to a starlit palette.
+- **Wind schedule**: The first four levels are calm; later levels vary between light and gusty wind.
+- **Pylon spacing**: New pylons need a small minimum distance from existing supports.
+- **Pylon dragging**: Pointer capture keeps a height adjustment active while the pointer moves.
+- **Pylon removal**: Select the remove tool, then choose a support to delete it from the route.
+- **Reset**: Reset clears the current route and lets you retry the same level.
+- **Ride timing**: The gondola ride lasts a little longer on each successive level.
+- **Terrain profile**: Each scene uses layered mountain silhouettes and a gently varied valley floor.
+- **Canvas scaling**: Scene geometry adapts to the canvas size and device-pixel ratio.
+- **Wind visuals**: Small animated streaks reflect the current weather condition.
+- **Cabin motion**: Wind conditions also influence the gondola's gentle sway.
+- **Keyboard shortcuts**: Press `R` to choose the remove tool or `Esc` to close the help dialog.
+- **Journey completion**: Completing the final level opens a dialog with a play-again option.
+- **Session state**: Level progress and pylon placement are kept in memory and restart when the page reloads.
+- **Runtime dependencies**: The game uses browser APIs and vanilla JavaScript; no package installation is needed.
+- **Interface semantics**: The canvas has an accessible label, and game notifications use a status region.

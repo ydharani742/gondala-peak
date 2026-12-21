@@ -22,6 +22,7 @@
   // Finishing the last level opens the campaign completion dialog.
   // Current level progress and pylons are held in memory for the active page.
   // Rendering and pointer interaction rely on native browser APIs.
+  // Level changes update the side-panel labels and progress indicator together.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
