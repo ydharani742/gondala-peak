@@ -56,3 +56,4 @@ No build tools or dependencies are required:
    - **Cable shape**: The cable is interpolated between supports with a sag curve for each span.
    - **Ground clearance**: Before a ride starts, the cabin path is checked at 101 points along the valley.
    - **Span strength**: The longest distance between supports is compared with the current level's limit.
+   - **Construction cost**: Each player-placed pylon adds `$80` to the route cost.
