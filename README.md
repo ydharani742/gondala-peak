@@ -71,3 +71,4 @@ No build tools or dependencies are required:
    - **Canvas scaling**: Scene geometry adapts to the canvas size and device-pixel ratio.
    - **Wind visuals**: Small animated streaks reflect the current weather condition.
    - **Cabin motion**: Wind conditions also influence the gondola's gentle sway.
+   - **Keyboard shortcuts**: Press `R` to choose the remove tool or `Esc` to close the help dialog.
