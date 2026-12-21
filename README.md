@@ -60,3 +60,4 @@ No build tools or dependencies are required:
    - **Level budgets**: Levels 1–5 start with `$420`; Levels 6–10 start with `$500`.
    - **Star thresholds**: Successful routes earn three stars below 40% of budget, two below 75%, or one otherwise.
    - **Obstacle rotation**: The scenery changes in two-level pairs: river, trees, houses, rocks, then river again.
+   - **Day and night**: Levels 1–5 use daytime scenery; Levels 6–10 switch to a starlit palette.
