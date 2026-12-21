@@ -66,3 +66,4 @@ No build tools or dependencies are required:
    - **Pylon dragging**: Pointer capture keeps a height adjustment active while the pointer moves.
    - **Pylon removal**: Select the remove tool, then choose a support to delete it from the route.
    - **Reset**: Reset clears the current route and lets you retry the same level.
+   - **Ride timing**: The gondola ride lasts a little longer on each successive level.
