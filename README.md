@@ -1,5 +1,9 @@
 # Gondola Peaks
 
+## Description
+
+**Gondola Peaks** is a web development project designed to provide an engaging, interactive, and user-friendly digital experience. The project focuses on creating a clean and attractive interface with smooth navigation and responsive layouts that adapt to different screen sizes, including desktops, laptops, tablets, and mobile devices. It aims to deliver a simple yet effective user experience through well-structured code and modern web technologies. This repository contains the source code, project updates, improvements, bug fixes, and documentation, with continuous development to enhance the overall functionality, performance, and usability of the application.
+
 An interactive alpine cable-car construction puzzle game built with HTML5 Canvas, CSS, and vanilla JavaScript. Place and adjust pylons across mountain valleys, manage cable sag and span limits, and guide passengers safely to the summit station.
 
 ## Features
