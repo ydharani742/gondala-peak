@@ -1,0 +1,10 @@
+{
+  "name": "gondala-peak",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repository checks for Gondola Peaks",
+  "scripts": {
+    "check": "node scripts/check-repository.js && node --check game.js",
+    "test": "node --test"
+  }
+}
