@@ -15,6 +15,7 @@
   // Reset clears the current route and simulation state without changing levels.
   // Ride progress is updated frame by frame with the browser animation loop.
   // Terrain height combines several smooth waves with a central valley.
+  // World positions are mapped into the visible span between the scene margins.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
