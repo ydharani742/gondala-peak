@@ -61,3 +61,4 @@ No build tools or dependencies are required:
    - **Star thresholds**: Successful routes earn three stars below 40% of budget, two below 75%, or one otherwise.
    - **Obstacle rotation**: The scenery changes in two-level pairs: river, trees, houses, rocks, then river again.
    - **Day and night**: Levels 1–5 use daytime scenery; Levels 6–10 switch to a starlit palette.
+   - **Wind schedule**: The first four levels are calm; later levels vary between light and gusty wind.

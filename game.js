@@ -8,6 +8,7 @@
   // The result card awards stars according to route cost after a successful ride.
   // The selected obstacle is drawn as a centerpiece in the valley scene.
   // The final five levels switch the sky and lighting to a night palette.
+  // Wind strength drives both the drifting particles and cabin sway.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
