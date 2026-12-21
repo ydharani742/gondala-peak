@@ -64,3 +64,4 @@ No build tools or dependencies are required:
    - **Wind schedule**: The first four levels are calm; later levels vary between light and gusty wind.
    - **Pylon spacing**: New pylons need a small minimum distance from existing supports.
    - **Pylon dragging**: Pointer capture keeps a height adjustment active while the pointer moves.
+   - **Pylon removal**: Select the remove tool, then choose a support to delete it from the route.
