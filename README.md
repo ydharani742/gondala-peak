@@ -55,3 +55,4 @@ No build tools or dependencies are required:
    - **Pylon supports**: Player-placed pylons become cable supports between the two stations.
    - **Cable shape**: The cable is interpolated between supports with a sag curve for each span.
    - **Ground clearance**: Before a ride starts, the cabin path is checked at 101 points along the valley.
+   - **Span strength**: The longest distance between supports is compared with the current level's limit.

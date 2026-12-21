@@ -2,6 +2,7 @@
   'use strict';
   // Cable geometry is calculated from the stations and placed pylon supports.
   // Canvas backing dimensions are scaled for high-density displays.
+  // Route strength is determined by the widest gap between consecutive supports.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
