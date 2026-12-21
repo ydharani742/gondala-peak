@@ -63,3 +63,4 @@ No build tools or dependencies are required:
    - **Day and night**: Levels 1–5 use daytime scenery; Levels 6–10 switch to a starlit palette.
    - **Wind schedule**: The first four levels are calm; later levels vary between light and gusty wind.
    - **Pylon spacing**: New pylons need a small minimum distance from existing supports.
+   - **Pylon dragging**: Pointer capture keeps a height adjustment active while the pointer moves.

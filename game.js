@@ -10,6 +10,7 @@
   // The final five levels switch the sky and lighting to a night palette.
   // Wind strength drives both the drifting particles and cabin sway.
   // Placement keeps neighboring pylons from being stacked too close together.
+  // Pointer capture lets a pylon drag continue beyond the initial pointer press.
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const $ = id => document.getElementById(id);
