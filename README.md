@@ -58,3 +58,4 @@ No build tools or dependencies are required:
    - **Span strength**: The longest distance between supports is compared with the current level's limit.
    - **Construction cost**: Each player-placed pylon adds `$80` to the route cost.
    - **Level budgets**: Levels 1–5 start with `$420`; Levels 6–10 start with `$500`.
+   - **Star thresholds**: Successful routes earn three stars below 40% of budget, two below 75%, or one otherwise.
